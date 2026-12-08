@@ -1,0 +1,7 @@
+work/
+figures_out/
+ref_source/
+00-rawdata/
+*.pyc
+__pycache__/
+.Rhistory

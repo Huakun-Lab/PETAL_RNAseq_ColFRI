@@ -1,0 +1,13 @@
+sample	library_name	compartment	genotype	treatment	rep
+SDN-1	ColFRI_NV_nuc_rep1	nuclear	Col-FRI	NV	1
+SDN-2	ColFRI_NV_nuc_rep2	nuclear	Col-FRI	NV	2
+SDN-3	ColFRI_NV_nuc_rep3	nuclear	Col-FRI	NV	3
+SDN-4	ColFRI_6WV_nuc_rep1	nuclear	Col-FRI	V6W	1
+SDN-5	ColFRI_6WV_nuc_rep2	nuclear	Col-FRI	V6W	2
+SDN-6	ColFRI_6WV_nuc_rep3	nuclear	Col-FRI	V6W	3
+SDCP-1	ColFRI_NV_cyt_rep1	cytoplasm	Col-FRI	NV	1
+SDCP-2	ColFRI_NV_cyt_rep2	cytoplasm	Col-FRI	NV	2
+SDCP-3	ColFRI_NV_cyt_rep3	cytoplasm	Col-FRI	NV	3
+SDCP-4	ColFRI_6WV_cyt_rep1	cytoplasm	Col-FRI	V6W	1
+SDCP-5	ColFRI_6WV_cyt_rep2	cytoplasm	Col-FRI	V6W	2
+SDCP-6	ColFRI_6WV_cyt_rep3	cytoplasm	Col-FRI	V6W	3

@@ -1,0 +1,82 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite the manuscript below. The code itself may
+  be cited through this file.
+title: >-
+  Compartment-resolved RNA sequencing analysis code for PETAL
+abstract: >-
+  Analysis code for the nuclear and cytoplasmic RNA-seq in the PETAL
+  manuscript: the processing pipeline from raw reads to gene-level TPM and
+  locus coverage, and one script per Figure 5 panel. Twelve Arabidopsis
+  thaliana Col-FRI libraries, 2 fractions x 2 conditions x 3 biological
+  replicates. Raw reads are in NCBI BioProject PRJNA1574320.
+type: software
+version: 1.0.0
+date-released: '2026-12-08'
+license: MIT
+repository-code: 'https://github.com/Huakun-Lab/PETAL_RNAseq_ColFRI'
+keywords:
+  - RNA-seq
+  - subcellular localisation
+  - nuclear retention
+  - Arabidopsis thaliana
+  - VIN3
+  - vernalisation
+authors:
+  - family-names: Dong
+    given-names: Qianli
+    affiliation: >-
+      Department of Cell and Developmental Biology, John Innes Centre,
+      Norwich Research Park, UK
+preferred-citation:
+  type: article
+  title: >-
+    PETAL enables scalable single-cell analysis of RNA abundance and
+    subcellular localisation in plants
+  authors:
+    - family-names: Duncan
+      given-names: Susan
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK
+    - family-names: Chambers
+      given-names: Thomas
+      affiliation: Earlham Institute, Norwich Research Park, UK
+    - family-names: Dong
+      given-names: Qianli
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK
+    - family-names: Schulten
+      given-names: Anna
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK
+    - family-names: Xu
+      given-names: Jin
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK
+    - family-names: Menon
+      given-names: Govind
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK
+    - family-names: Simm
+      given-names: Eve
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK
+    - family-names: Zhang
+      given-names: Huakun
+      affiliation: >-
+        Key Laboratory of Molecular Epigenetics of the Ministry of Education,
+        Northeast Normal University, Changchun, China
+    - family-names: Li
+      given-names: Ke
+      affiliation: Earlham Institute, Norwich Research Park, UK
+    - family-names: Ding
+      given-names: Yiliang
+      affiliation: >-
+        Department of Cell and Developmental Biology, John Innes Centre,
+        Norwich Research Park, UK

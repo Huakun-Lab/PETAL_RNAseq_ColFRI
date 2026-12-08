@@ -1,0 +1,15 @@
+# conda env create -f environment.yml && conda activate petal-rnaseq
+#
+# Versions are those actually used for the analyses in the paper.
+name: petal-rnaseq
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - pysam
+  - fastp=0.23.4
+  - salmon=1.10.3
+  - star=2.7.11b
+  - samtools=1.19.2
+  - gffread=0.12.7
+  - seqkit=2.13.0
+  - r-base=4.3.3           # figures/ use base R only (cairo_pdf)
